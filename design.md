@@ -19,3 +19,14 @@ Pre-build architecture and data contract specification for **Harvest-IQ-analytic
 - **Deductions**: Sum applicable batch deductions such as mandi/market fees, transport/freight charges, handling/loading costs, and quality/moisture cuts.
 - **Net Realisation**:
   $$\text{Net Realisation} = \text{Gross Value} - \text{Total Deductions}$$
+
+## 5. Work Split
+
+| Area | Owner |
+|---|---|
+| Loading | Anuj |
+| Validation | Sujal |
+| Market data | Karthikeyan |
+| Dashboard | Animesh |
+
+Each team member owns one area. Measures and SQL, the findings report and the data quality note: owners to be confirmed by the team.
