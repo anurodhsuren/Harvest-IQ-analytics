@@ -13,5 +13,5 @@ data/clean/
 .DS_Store
 Thumbs.db
 *.log
-mlruns/data/staged/
+mlruns/
 data/staged/
