@@ -14,3 +14,4 @@ data/clean/
 Thumbs.db
 *.log
 mlruns/data/staged/
+data/staged/
