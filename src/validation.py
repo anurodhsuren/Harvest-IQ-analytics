@@ -263,7 +263,7 @@ def validate_harvest_data(df):
     )
     # 8. Export validated and set-aside records
 
-    output_dir = Path("data/staged")
+    output_dir = Path("logs")
     output_dir.mkdir(parents=True, exist_ok=True)
 
     # Combine LOADED and CORRECTED records
