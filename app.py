@@ -64,3 +64,16 @@ st.info(
 )
 
 st.write("Market price data is awaiting the team's output.")
+
+st.subheader("Validation Status")
+
+st.info(
+    "Actual validation counts will be displayed "
+    "after receiving the approved team output."
+)
+st.subheader("August 2026 – Market-wise Price Comparison")
+
+st.info(
+    "Market-wise Minimum, Modal and Maximum prices "
+    "will be displayed after receiving verified CEDA data."
+)
