@@ -272,11 +272,17 @@ def validate_harvest_data(df):
     # Extract SET_ASIDE records
     set_aside_df = df[df["validation_status"] == "SET_ASIDE"].copy()
 
-    # Save validated transactions
-    validated_df.to_csv(output_dir / "validated_transactions.csv", index=False)
+    # Drop sensitive columns from exported files
+    columns_to_drop = ["PARTY_NAME", "VILLAGE"]
 
-    # Save set-aside transactions
-    set_aside_df.to_csv(output_dir / "set_aside_transactions.csv", index=False)
+    validated_export_df = validated_df.drop(columns=columns_to_drop, errors="ignore")
+
+    set_aside_export_df = set_aside_df.drop(columns=columns_to_drop, errors="ignore")
+
+    # Save exported files
+    validated_export_df.to_csv(output_dir / "validated_transactions.csv", index=False)
+
+    set_aside_export_df.to_csv(output_dir / "set_aside_transactions.csv", index=False)
 
     print("\nCSV EXPORT SUMMARY")
     print("Validated records:", len(validated_df))
