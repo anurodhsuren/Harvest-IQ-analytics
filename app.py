@@ -1,4 +1,5 @@
 import streamlit as st
+import pandas as pd
 
 st.set_page_config(
     page_title="Harvest IQ Analytics",
@@ -42,6 +43,20 @@ st.info(
 )
 
 st.write("Reconciliation data is awaiting the team's approved output.")
+reconciliation_df = pd.read_csv("file_reconciliation.csv")
+
+st.subheader("File-wise Reconciliation")
+
+st.dataframe(
+    reconciliation_df,
+    use_container_width=True,
+    hide_index=True
+)
+
+st.metric(
+    "Total Records Reconciled",
+    f"{reconciliation_df['rows_in'].sum():,}"
+)
 
 st.divider()
 
@@ -52,8 +67,28 @@ st.info(
     "set-aside records and validation issues by reason."
 )
 
-st.write("Validation data is awaiting privacy review and team approval.")
+validation_col1, validation_col2, validation_col3, validation_col4 = st.columns(4)
 
+with validation_col1:
+    st.metric("Total Records", "1,555")
+
+with validation_col2:
+    st.metric("Loaded", "281")
+
+with validation_col3:
+    st.metric("Corrected", "1,107")
+
+with validation_col4:
+    st.metric("Set Aside", "167")
+st.subheader("Set-Aside Records by Reason")
+
+set_aside_df = pd.read_csv("set_aside_summary.csv")
+
+st.dataframe(
+    set_aside_df,
+    use_container_width=True,
+    hide_index=True
+)
 st.divider()
 
 st.header("3. Public Market Prices")
@@ -65,12 +100,6 @@ st.info(
 
 st.write("Market price data is awaiting the team's output.")
 
-st.subheader("Validation Status")
-
-st.info(
-    "Actual validation counts will be displayed "
-    "after receiving the approved team output."
-)
 st.subheader("August 2026 – Market-wise Price Comparison")
 
 st.info(
