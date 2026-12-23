@@ -1,0 +1,115 @@
+Arrival_Date,Commodity,Commodity_Code,District,Grade,Market,Max_Price,Min_Price,Modal_Price,State,Variety
+25/08/2026,Apple,17,Shimla,Grade A,PMY Dhalli Shimla,14500.0,8000.0,10000.0,Himachal Pradesh,Apple
+14/08/2026,Apple,17,Shimla,Grade A,PMY Dhalli Shimla,10000.0,2500.0,7000.0,Himachal Pradesh,Apple
+07/08/2026,Apple,17,Shimla,Grade A,PMY Dhalli Shimla,20000.0,9000.0,13000.0,Himachal Pradesh,Apple
+18/08/2026,Apple,17,Shimla,Grade A,PMY Dhalli Shimla,10000.0,4000.0,8000.0,Himachal Pradesh,Apple
+26/08/2026,Apple,17,Shimla,Grade A,PMY Dhalli Shimla,15000.0,8000.0,11000.0,Himachal Pradesh,Royal Delicious
+13/08/2026,Apple,17,Shimla,Grade A,PMY Dhalli Shimla,16000.0,6000.0,10000.0,Himachal Pradesh,Delicious
+27/08/2026,Apple,17,Shimla,Grade A,PMY Dhalli Shimla,12000.0,8000.0,9000.0,Himachal Pradesh,Royal Delicious
+04/08/2026,Apple,17,Shimla,Grade A,PMY Dhalli Shimla,15000.0,8000.0,10000.0,Himachal Pradesh,Apple
+06/08/2026,Apple,17,Shimla,Grade A,PMY Dhalli Shimla,30000.0,8000.0,20000.0,Himachal Pradesh,Apple
+11/08/2026,Apple,17,Shimla,Grade A,PMY Dhalli Shimla,17000.0,5000.0,10000.0,Himachal Pradesh,Apple
+10/08/2026,Apple,17,Shimla,Grade A,PMY Dhalli Shimla,15000.0,5000.0,10000.0,Himachal Pradesh,Delicious
+10/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,16000.0,2500.0,11000.0,Himachal Pradesh,Royal Delicious
+15/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,17500.0,2500.0,11500.0,Himachal Pradesh,Royal Delicious
+19/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,16550.0,2500.0,10000.0,Himachal Pradesh,Royal Delicious
+21/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,15500.0,2500.0,11000.0,Himachal Pradesh,Royal Delicious
+12/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,15000.0,2500.0,10500.0,Himachal Pradesh,Royal Delicious
+31/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,16000.0,3000.0,10500.0,Himachal Pradesh,Royal Delicious
+30/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,16000.0,3000.0,10500.0,Himachal Pradesh,Royal Delicious
+11/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,17500.0,3000.0,12000.0,Himachal Pradesh,Royal Delicious
+08/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,17000.0,3000.0,11000.0,Himachal Pradesh,Royal Delicious
+18/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,18750.0,2500.0,10000.0,Himachal Pradesh,Royal Delicious
+14/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,18000.0,2500.0,11000.0,Himachal Pradesh,Royal Delicious
+16/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,16000.0,2500.0,11000.0,Himachal Pradesh,Royal Delicious
+24/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,15000.0,2500.0,10500.0,Himachal Pradesh,Royal Delicious
+25/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,15000.0,2500.0,10000.0,Himachal Pradesh,Royal Delicious
+28/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,16000.0,3000.0,11000.0,Himachal Pradesh,Royal Delicious
+02/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,20500.0,3000.0,12500.0,Himachal Pradesh,Royal Delicious
+04/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,20500.0,3000.0,11500.0,Himachal Pradesh,Royal Delicious
+06/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,18000.0,3000.0,11000.0,Himachal Pradesh,Royal Delicious
+07/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,17500.0,2500.0,11000.0,Himachal Pradesh,Royal Delicious
+20/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,15500.0,2500.0,10500.0,Himachal Pradesh,Royal Delicious
+23/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,16000.0,2500.0,11000.0,Himachal Pradesh,Royal Delicious
+01/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,19000.0,2500.0,11500.0,Himachal Pradesh,Royal Delicious
+05/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,19000.0,3000.0,11000.0,Himachal Pradesh,Royal Delicious
+03/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,21000.0,3000.0,11000.0,Himachal Pradesh,Royal Delicious
+09/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,17000.0,2500.0,11500.0,Himachal Pradesh,Royal Delicious
+13/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,15000.0,2500.0,10000.0,Himachal Pradesh,Royal Delicious
+22/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,16250.0,2500.0,11000.0,Himachal Pradesh,Royal Delicious
+27/08/2026,Apple,17,Shimla,Grade A,SMY Bhattakufar,15000.0,2500.0,11000.0,Himachal Pradesh,Royal Delicious
+27/08/2026,Apple,17,Shimla,Grade B,SMY Kharapather,37500.0,20000.0,27500.0,Himachal Pradesh,Royal Delicious
+06/08/2026,Apple,17,Shimla,Grade B,SMY Mehndli,80000.0,17500.0,40000.0,Himachal Pradesh,Royal Delicious
+15/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,82500.0,12500.0,40000.0,Himachal Pradesh,Royal Delicious
+13/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,60000.0,12500.0,37500.0,Himachal Pradesh,Royal Delicious
+16/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,70000.0,12500.0,35000.0,Himachal Pradesh,Royal Delicious
+18/08/2026,Apple,17,Shimla,Grade B,SMY Mehndli,80000.0,12500.0,45000.0,Himachal Pradesh,Royal Delicious
+26/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,77500.0,10000.0,37500.0,Himachal Pradesh,Royal Delicious
+04/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,75000.0,15000.0,40000.0,Himachal Pradesh,Royal Delicious
+14/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,75000.0,12500.0,37500.0,Himachal Pradesh,Royal Delicious
+17/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,75000.0,12500.0,37500.0,Himachal Pradesh,Royal Delicious
+25/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,80000.0,10000.0,40000.0,Himachal Pradesh,Royal Delicious
+27/08/2026,Apple,17,Shimla,Grade B,SMY Mehndli,70000.0,10000.0,35000.0,Himachal Pradesh,Royal Delicious
+03/08/2026,Apple,17,Shimla,Grade B,SMY Mehndli,62500.0,12500.0,37500.0,Himachal Pradesh,Royal Delicious
+29/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,75000.0,10000.0,37500.0,Himachal Pradesh,Royal Delicious
+07/08/2026,Apple,17,Shimla,Grade B,SMY Mehndli,60000.003,53333.336,56666.6695,Himachal Pradesh,Royal Delicious
+10/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,80000.0,12500.0,40000.0,Himachal Pradesh,Royal Delicious
+01/08/2026,Apple,17,Shimla,Grade B,SMY Mehndli,57500.0,12500.0,35000.0,Himachal Pradesh,Royal Delicious
+02/08/2026,Apple,17,Shimla,Grade B,SMY Mehndli,80000.0,12500.0,40000.0,Himachal Pradesh,Royal Delicious
+09/08/2026,Apple,17,Shimla,Grade B,SMY Mehndli,55000.0,10000.0,40000.0,Himachal Pradesh,Royal Delicious
+18/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,75000.0,12500.0,37500.0,Himachal Pradesh,Royal Delicious
+19/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,80000.0,12500.0,45000.0,Himachal Pradesh,Royal Delicious
+21/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,77500.0,12500.0,37500.0,Himachal Pradesh,Royal Delicious
+22/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,65000.0,12500.0,35000.0,Himachal Pradesh,Royal Delicious
+31/08/2026,Apple,17,Shimla,Grade B,SMY Mehndli,55500.0,10000.0,35000.0,Himachal Pradesh,Royal Delicious
+30/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,77500.0,10000.0,37500.0,Himachal Pradesh,Royal Delicious
+05/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,60000.0,15000.0,35000.0,Himachal Pradesh,Royal Delicious
+11/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,68500.0,12500.0,50000.0,Himachal Pradesh,Royal Delicious
+12/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,75000.0,12500.0,37500.0,Himachal Pradesh,Royal Delicious
+20/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,62500.0,12500.0,35000.0,Himachal Pradesh,Royal Delicious
+24/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,70000.0,10000.0,35000.0,Himachal Pradesh,Royal Delicious
+23/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,55000.0,12500.0,32500.0,Himachal Pradesh,Royal Delicious
+28/08/2026,Apple,17,Shimla,Grade A,SMY Mehndli,67500.0,10000.0,37500.0,Himachal Pradesh,Royal Delicious
+16/08/2026,Apple,17,Shimla,Grade A,SMY Nerwa,10000.0,2500.0,7500.0,Himachal Pradesh,Apple
+17/08/2026,Apple,17,Shimla,Grade A,SMY Nerwa,10000.0,2500.0,7000.0,Himachal Pradesh,Apple
+18/08/2026,Apple,17,Shimla,Grade A,SMY Parala,13500.0,2000.0,7750.0,Himachal Pradesh,Royal Delicious
+21/08/2026,Apple,17,Shimla,Grade A,SMY Parala,13500.0,2000.0,7750.0,Himachal Pradesh,Royal Delicious
+24/08/2026,Apple,17,Shimla,Grade A,SMY Parala,14000.0,2000.0,8000.0,Himachal Pradesh,Royal Delicious
+16/08/2026,Apple,17,Shimla,Grade A,SMY Parala,16000.0,2000.0,9000.0,Himachal Pradesh,Royal Delicious
+19/08/2026,Apple,17,Shimla,Grade A,SMY Parala,13000.0,2000.0,7500.0,Himachal Pradesh,Royal Delicious
+26/08/2026,Apple,17,Shimla,Grade A,SMY Parala,14000.0,2000.0,8000.0,Himachal Pradesh,Royal Delicious
+30/08/2026,Apple,17,Shimla,Grade A,SMY Parala,15500.0,2000.0,8750.0,Himachal Pradesh,Royal Delicious
+01/08/2026,Apple,17,Shimla,Grade A,SMY Parala,17000.0,2000.0,9500.0,Himachal Pradesh,Royal Delicious
+03/08/2026,Apple,17,Shimla,Grade A,SMY Parala,18500.0,2000.0,10250.0,Himachal Pradesh,Royal Delicious
+09/08/2026,Apple,17,Shimla,Grade A,SMY Parala,16000.0,2000.0,9000.0,Himachal Pradesh,Royal Delicious
+12/08/2026,Apple,17,Shimla,Grade A,SMY Parala,14500.0,2000.0,8250.0,Himachal Pradesh,Royal Delicious
+14/08/2026,Apple,17,Shimla,Grade A,SMY Parala,13500.0,2000.0,7750.0,Himachal Pradesh,Royal Delicious
+25/08/2026,Apple,17,Shimla,Grade A,SMY Parala,14500.0,2000.0,7750.0,Himachal Pradesh,Royal Delicious
+29/08/2026,Apple,17,Shimla,Grade A,SMY Parala,14000.0,2000.0,8000.0,Himachal Pradesh,Royal Delicious
+02/08/2026,Apple,17,Shimla,Grade A,SMY Parala,16000.0,3000.0,9500.0,Himachal Pradesh,Royal Delicious
+05/08/2026,Apple,17,Shimla,Grade A,SMY Parala,20000.0,2000.0,11000.0,Himachal Pradesh,Royal Delicious
+07/08/2026,Apple,17,Shimla,Grade A,SMY Parala,19000.0,2000.0,10500.0,Himachal Pradesh,Royal Delicious
+11/08/2026,Apple,17,Shimla,Grade A,SMY Parala,15000.0,2000.0,8500.0,Himachal Pradesh,Royal Delicious
+08/08/2026,Apple,17,Shimla,Grade A,SMY Parala,17500.0,2500.0,10000.0,Himachal Pradesh,Royal Delicious
+10/08/2026,Apple,17,Shimla,Grade A,SMY Parala,16500.0,2000.0,9250.0,Himachal Pradesh,Royal Delicious
+22/08/2026,Apple,17,Shimla,Grade A,SMY Parala,14000.0,2000.0,8000.0,Himachal Pradesh,Royal Delicious
+31/08/2026,Apple,17,Shimla,Grade A,SMY Parala,15000.0,2000.0,8500.0,Himachal Pradesh,Royal Delicious
+04/08/2026,Apple,17,Shimla,Grade A,SMY Parala,21500.0,2000.0,11750.0,Himachal Pradesh,Royal Delicious
+06/08/2026,Apple,17,Shimla,Grade A,SMY Parala,20500.0,2000.0,11250.0,Himachal Pradesh,Royal Delicious
+13/08/2026,Apple,17,Shimla,Grade A,SMY Parala,14000.0,2000.0,8000.0,Himachal Pradesh,Royal Delicious
+20/08/2026,Apple,17,Shimla,Grade A,SMY Parala,14000.0,2000.0,8000.0,Himachal Pradesh,Royal Delicious
+23/08/2026,Apple,17,Shimla,Grade A,SMY Parala,15000.0,2000.0,8500.0,Himachal Pradesh,Royal Delicious
+28/08/2026,Apple,17,Shimla,Grade A,SMY Parala,13000.0,2000.0,7500.0,Himachal Pradesh,Royal Delicious
+31/08/2026,Apple,17,Shimla,Small,SMY Rampur,4500.0,4000.0,4200.0,Himachal Pradesh,Apple
+19/08/2026,Apple,17,Shimla,Small,SMY Rampur,5000.0,4000.0,4500.0,Himachal Pradesh,Apple
+26/08/2026,Apple,17,Shimla,Small,SMY Rampur,3500.0,3500.0,3500.0,Himachal Pradesh,Apple
+21/08/2026,Apple,17,Shimla,Grade B,SMY Rampur,5500.0,4000.0,5000.0,Himachal Pradesh,Apple
+10/08/2026,Apple,17,Shimla,Local,SMY Rampur,7000.0,5000.0,6000.0,Himachal Pradesh,Apple
+12/08/2026,Apple,17,Shimla,Grade A,SMY Theog,9000.0,2500.0,7500.0,Himachal Pradesh,Apple
+13/08/2026,Apple,17,Shimla,Grade A,SMY Theog,10000.0,2000.0,6500.0,Himachal Pradesh,Apple
+20/08/2026,Apple,17,Shimla,Grade A,SMY Theog,8500.0,2500.0,6500.0,Himachal Pradesh,Apple
+24/08/2026,Apple,17,Shimla,Grade A,SMY Theog,7000.0,2500.0,5000.0,Himachal Pradesh,Apple
+04/08/2026,Apple,17,Shimla,Grade A,SMY Theog,12500.0,2500.0,9000.0,Himachal Pradesh,Royal Delicious
+31/08/2026,Apple,17,Shimla,Grade A,SMY Theog,8000.0,2500.0,6000.0,Himachal Pradesh,Apple
+10/08/2026,Apple,17,Shimla,Grade A,SMY Theog,10000.0,2500.0,7000.0,Himachal Pradesh,Apple
+14/08/2026,Apple,17,Shimla,Grade A,SMY Theog,10000.0,2500.0,8000.0,Himachal Pradesh,Apple
