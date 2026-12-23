@@ -1,0 +1,7 @@
+TXN_DATE,MARKET,VARIETY,GRADE,QTY,UNIT,RATE,AMOUNT,Modal_Price_Rs_per_kg,Public_Price_Available,Comparable_Unit
+2026-08-15,Azadpur,Royal Delicious,Small,720,Kg,55.78,40162,,False,True
+2026-08-14,Parala,Royal Delicious,ES,240,Kg,58.71,14090,77.5,True,True
+2026-08-01,Parala,Royal Delicious,Extra Small,120,Crates,36.05,86523,95.0,True,False
+2026-08-29,Parala,Royal Delicious,XL,100,Boxes,65.56,157353,80.0,True,False
+2026-08-12,Azadpur,Royal Delicious,Large,12,Crates,2123.2,21232,132.5,True,False
+2026-08-09,Parala,Royal Delicious,Small,150,Boxes,56.48,203335,90.0,True,False
