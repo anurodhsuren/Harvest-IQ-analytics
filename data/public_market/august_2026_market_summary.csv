@@ -1,0 +1,4 @@
+﻿Month,State,Market,Price_Rs_Per_Quintal,Arrivals_Metric_Tonnes,Price_Source,Arrival_Source,Data_Type
+August 2026,Delhi,APMC Azadpur,7493.1,87516.6,AGMARKNET monthly API,AGMARKNET monthly API,Monthly summary
+August 2026,Himachal Pradesh,SMY Parala,8719.31,13670.08,AGMARKNET monthly API,AGMARKNET monthly API,Monthly summary
+August 2026,Himachal Pradesh,SMY Bhattakufar,10871.93,5323.71,AGMARKNET monthly API,AGMARKNET monthly API,Monthly summary

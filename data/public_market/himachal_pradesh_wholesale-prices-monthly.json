@@ -1,0 +1,392 @@
+{
+  "data": [
+    {
+      "key": "region_info",
+      "columns": [
+        {
+          "key": "market",
+          "title": "Market"
+        }
+      ]
+    },
+    {
+      "key": "prices",
+      "columns": [
+        {
+          "key": "prices_august_2026",
+          "title": "Prices August, 2026 (Rs./Quintal)"
+        },
+        {
+          "key": "prices_july_2026",
+          "title": "Prices July, 2026 (Rs./Quintal)"
+        },
+        {
+          "key": "prices_august_2025",
+          "title": "Prices August, 2025 (Rs./Quintal)"
+        }
+      ]
+    },
+    {
+      "key": "percentage_change",
+      "columns": [
+        {
+          "key": "change_over_previous_month",
+          "title": "Change (Over Previous Month)"
+        },
+        {
+          "key": "change_over_previous_year",
+          "title": "Change (Over Previous Year)"
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "market": "PMY Bilaspur",
+      "prices_july_2026": 20940,
+      "prices_august_2025": 8292.57,
+      "prices_august_2026": 17120.25,
+      "change_over_previous_year": "106.5",
+      "change_over_previous_month": "-18.2"
+    },
+    {
+      "market": "PMY Chamba",
+      "prices_july_2026": 11000,
+      "prices_august_2025": 7500,
+      "prices_august_2026": 6781.25,
+      "change_over_previous_year": "-9.6",
+      "change_over_previous_month": "-38.4"
+    },
+    {
+      "market": "PMY Dhalli Shimla",
+      "prices_july_2026": 13389.31,
+      "prices_august_2025": 7320.54,
+      "prices_august_2026": 10619.69,
+      "change_over_previous_year": "45.1",
+      "change_over_previous_month": "-20.7"
+    },
+    {
+      "market": "PMY Hamirpur",
+      "prices_july_2026": 16573.08,
+      "prices_august_2025": 9833.67,
+      "prices_august_2026": 12178.89,
+      "change_over_previous_year": "23.9",
+      "change_over_previous_month": "-26.5"
+    },
+    {
+      "market": "PMY Kangni Mandi",
+      "prices_july_2026": 14393.33,
+      "prices_august_2025": null,
+      "prices_august_2026": 10976.44,
+      "change_over_previous_year": null,
+      "change_over_previous_month": "-23.7"
+    },
+    {
+      "market": "PMY Kangra",
+      "prices_july_2026": 13857.87,
+      "prices_august_2025": 8678.63,
+      "prices_august_2026": 10664.29,
+      "change_over_previous_year": "22.9",
+      "change_over_previous_month": "-23.1"
+    },
+    {
+      "market": "PMY Kather Solan",
+      "prices_july_2026": 13461.22,
+      "prices_august_2025": 6061.26,
+      "prices_august_2026": 12199.13,
+      "change_over_previous_year": "101.3",
+      "change_over_previous_month": "-9.4"
+    },
+    {
+      "market": "PMY Kullu",
+      "prices_july_2026": null,
+      "prices_august_2025": 3940,
+      "prices_august_2026": null,
+      "change_over_previous_year": null,
+      "change_over_previous_month": null
+    },
+    {
+      "market": "PMY Paonta Sahib",
+      "prices_july_2026": 18000,
+      "prices_august_2025": 8112.62,
+      "prices_august_2026": 9000,
+      "change_over_previous_year": "10.9",
+      "change_over_previous_month": "-50.0"
+    },
+    {
+      "market": "PMY Una",
+      "prices_july_2026": 17998.78,
+      "prices_august_2025": 10396.01,
+      "prices_august_2026": 12564.38,
+      "change_over_previous_year": "20.9",
+      "change_over_previous_month": "-30.2"
+    },
+    {
+      "market": "SMY Baijnath",
+      "prices_july_2026": 13285.71,
+      "prices_august_2025": 7476.19,
+      "prices_august_2026": 7915.86,
+      "change_over_previous_year": "5.9",
+      "change_over_previous_month": "-40.4"
+    },
+    {
+      "market": "SMY Bandrol",
+      "prices_july_2026": 16015.45,
+      "prices_august_2025": 5604,
+      "prices_august_2026": 8394.01,
+      "change_over_previous_year": "49.8",
+      "change_over_previous_month": "-47.6"
+    },
+    {
+      "market": "SMY Bhattakufar",
+      "prices_july_2026": 11328.11,
+      "prices_august_2025": null,
+      "prices_august_2026": 10871.93,
+      "change_over_previous_year": null,
+      "change_over_previous_month": "-4.0"
+    },
+    {
+      "market": "SMY Bhuntar",
+      "prices_july_2026": 12702.47,
+      "prices_august_2025": 6128.49,
+      "prices_august_2026": 7268.68,
+      "change_over_previous_year": "18.6",
+      "change_over_previous_month": "-42.8"
+    },
+    {
+      "market": "SMY Chail Chowk",
+      "prices_july_2026": null,
+      "prices_august_2025": 1810.48,
+      "prices_august_2026": 2520,
+      "change_over_previous_year": "39.2",
+      "change_over_previous_month": null
+    },
+    {
+      "market": "SMY Chauri Bihal",
+      "prices_july_2026": 6615.38,
+      "prices_august_2025": 4678.37,
+      "prices_august_2026": 6081.75,
+      "change_over_previous_year": "30.0",
+      "change_over_previous_month": "-8.1"
+    },
+    {
+      "market": "SMY Dhanotu",
+      "prices_july_2026": 14322.89,
+      "prices_august_2025": 5448.18,
+      "prices_august_2026": 11808.53,
+      "change_over_previous_year": "116.7",
+      "change_over_previous_month": "-17.6"
+    },
+    {
+      "market": "SMY Dharamshala",
+      "prices_july_2026": 16043.78,
+      "prices_august_2025": 8866.75,
+      "prices_august_2026": 9153.39,
+      "change_over_previous_year": "3.2",
+      "change_over_previous_month": "-43.0"
+    },
+    {
+      "market": "SMY Jaisinghpur",
+      "prices_july_2026": 16016.67,
+      "prices_august_2025": 10903.1,
+      "prices_august_2026": 12153.85,
+      "change_over_previous_year": "11.5",
+      "change_over_previous_month": "-24.1"
+    },
+    {
+      "market": "SMY Jassur",
+      "prices_july_2026": 11665.71,
+      "prices_august_2025": 5254.31,
+      "prices_august_2026": 6225.35,
+      "change_over_previous_year": "18.5",
+      "change_over_previous_month": "-46.6"
+    },
+    {
+      "market": "SMY Jogindernagar",
+      "prices_july_2026": 12952.38,
+      "prices_august_2025": null,
+      "prices_august_2026": 8004.54,
+      "change_over_previous_year": null,
+      "change_over_previous_month": "-38.2"
+    },
+    {
+      "market": "SMY Jwalaji",
+      "prices_july_2026": 12500,
+      "prices_august_2025": null,
+      "prices_august_2026": 11800,
+      "change_over_previous_year": null,
+      "change_over_previous_month": "-5.6"
+    },
+    {
+      "market": "SMY Kharapather",
+      "prices_july_2026": null,
+      "prices_august_2025": null,
+      "prices_august_2026": 27500,
+      "change_over_previous_year": null,
+      "change_over_previous_month": null
+    },
+    {
+      "market": "SMY Khegsu",
+      "prices_july_2026": 8700.8,
+      "prices_august_2025": null,
+      "prices_august_2026": 7718.64,
+      "change_over_previous_year": null,
+      "change_over_previous_month": "-11.3"
+    },
+    {
+      "market": "SMY Mehndli",
+      "prices_july_2026": 38422.1,
+      "prices_august_2025": null,
+      "prices_august_2026": 38469,
+      "change_over_previous_year": null,
+      "change_over_previous_month": "0.1"
+    },
+    {
+      "market": "SMY Nadaun",
+      "prices_july_2026": 17854.57,
+      "prices_august_2025": 9677.97,
+      "prices_august_2026": 11861.78,
+      "change_over_previous_year": "22.6",
+      "change_over_previous_month": "-33.6"
+    },
+    {
+      "market": "SMY Nagrota Bagwan",
+      "prices_july_2026": 12714.29,
+      "prices_august_2025": 7073.95,
+      "prices_august_2026": 10183.72,
+      "change_over_previous_year": "44.0",
+      "change_over_previous_month": "-19.9"
+    },
+    {
+      "market": "SMY Nahan",
+      "prices_july_2026": 21117.65,
+      "prices_august_2025": 7596.69,
+      "prices_august_2026": 12285.71,
+      "change_over_previous_year": "61.7",
+      "change_over_previous_month": "-41.8"
+    },
+    {
+      "market": "SMY Nalagarh",
+      "prices_july_2026": null,
+      "prices_august_2025": 4930.03,
+      "prices_august_2026": 4210.14,
+      "change_over_previous_year": "-14.6",
+      "change_over_previous_month": null
+    },
+    {
+      "market": "SMY Nerwa",
+      "prices_july_2026": null,
+      "prices_august_2025": 4433.78,
+      "prices_august_2026": 7263.16,
+      "change_over_previous_year": "63.8",
+      "change_over_previous_month": null
+    },
+    {
+      "market": "SMY Palampur",
+      "prices_july_2026": 14390.91,
+      "prices_august_2025": 9346.66,
+      "prices_august_2026": 10942.39,
+      "change_over_previous_year": "17.1",
+      "change_over_previous_month": "-24.0"
+    },
+    {
+      "market": "SMY Parala",
+      "prices_july_2026": 9167.09,
+      "prices_august_2025": null,
+      "prices_august_2026": 8719.31,
+      "change_over_previous_year": null,
+      "change_over_previous_month": "-4.9"
+    },
+    {
+      "market": "SMY Parwanoo",
+      "prices_july_2026": 13593.74,
+      "prices_august_2025": 7086.83,
+      "prices_august_2026": 11227.28,
+      "change_over_previous_year": "58.4",
+      "change_over_previous_month": "-17.4"
+    },
+    {
+      "market": "SMY Patli Kulh",
+      "prices_july_2026": 9762.78,
+      "prices_august_2025": 5163.94,
+      "prices_august_2026": 7241.63,
+      "change_over_previous_year": "40.2",
+      "change_over_previous_month": "-25.8"
+    },
+    {
+      "market": "SMY Rampur",
+      "prices_july_2026": 5200,
+      "prices_august_2025": 2726.52,
+      "prices_august_2026": 4887.04,
+      "change_over_previous_year": "79.2",
+      "change_over_previous_month": "-6.0"
+    },
+    {
+      "market": "SMY Rohroo",
+      "prices_july_2026": null,
+      "prices_august_2025": 5298.58,
+      "prices_august_2026": null,
+      "change_over_previous_year": null,
+      "change_over_previous_month": null
+    },
+    {
+      "market": "SMY Santoshgarh",
+      "prices_july_2026": 12817.31,
+      "prices_august_2025": 6111.58,
+      "prices_august_2026": 6746.59,
+      "change_over_previous_year": "10.4",
+      "change_over_previous_month": "-47.4"
+    },
+    {
+      "market": "SMY Shatt",
+      "prices_july_2026": 8031.11,
+      "prices_august_2025": null,
+      "prices_august_2026": 4813.19,
+      "change_over_previous_year": null,
+      "change_over_previous_month": "-40.1"
+    },
+    {
+      "market": "SMY Takarla",
+      "prices_july_2026": 15956.52,
+      "prices_august_2025": null,
+      "prices_august_2026": null,
+      "change_over_previous_year": null,
+      "change_over_previous_month": null
+    },
+    {
+      "market": "SMY Takoli",
+      "prices_july_2026": 8386.15,
+      "prices_august_2025": 4350.4,
+      "prices_august_2026": 6158.98,
+      "change_over_previous_year": "41.6",
+      "change_over_previous_month": "-26.6"
+    },
+    {
+      "market": "SMY Theog",
+      "prices_july_2026": 8729.73,
+      "prices_august_2025": null,
+      "prices_august_2026": 7436.6,
+      "change_over_previous_year": null,
+      "change_over_previous_month": "-14.8"
+    },
+    {
+      "market": "SMY Wakhnaghat",
+      "prices_july_2026": null,
+      "prices_august_2025": 8000,
+      "prices_august_2026": null,
+      "change_over_previous_year": null,
+      "change_over_previous_month": null
+    }
+  ],
+  "title": "Market-wise Wholesale Prices Monthly Analysis (All Districts) for Apple in Himachal Pradesh - August, 2026",
+  "average": {
+    "market": "Average",
+    "prices_july_2026": 13940.2,
+    "prices_august_2025": 6712.97,
+    "prices_august_2026": 10314.93,
+    "change_over_previous_year": null,
+    "change_over_previous_month": null
+  },
+  "message": "Data fetched successfully.",
+  "success": true
+}

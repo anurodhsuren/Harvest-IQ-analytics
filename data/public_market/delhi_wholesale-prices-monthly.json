@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "key": "region_info",
+      "columns": [
+        {
+          "key": "market",
+          "title": "Market"
+        }
+      ]
+    },
+    {
+      "key": "prices",
+      "columns": [
+        {
+          "key": "prices_august_2026",
+          "title": "Prices August, 2026 (Rs./Quintal)"
+        },
+        {
+          "key": "prices_july_2026",
+          "title": "Prices July, 2026 (Rs./Quintal)"
+        },
+        {
+          "key": "prices_august_2025",
+          "title": "Prices August, 2025 (Rs./Quintal)"
+        }
+      ]
+    },
+    {
+      "key": "percentage_change",
+      "columns": [
+        {
+          "key": "change_over_previous_month",
+          "title": "Change (Over Previous Month)"
+        },
+        {
+          "key": "change_over_previous_year",
+          "title": "Change (Over Previous Year)"
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "market": "APMC Azadpur",
+      "prices_july_2026": 8695.58,
+      "prices_august_2025": 7307.92,
+      "prices_august_2026": 7493.1,
+      "change_over_previous_year": "2.5",
+      "change_over_previous_month": "-13.8"
+    },
+    {
+      "market": "APMC Keshopur",
+      "prices_july_2026": 22214.23,
+      "prices_august_2025": null,
+      "prices_august_2026": 15106.99,
+      "change_over_previous_year": null,
+      "change_over_previous_month": "-32.0"
+    }
+  ],
+  "title": "Market-wise Wholesale Prices Monthly Analysis (All Districts) for Apple in NCT of Delhi - August, 2026",
+  "average": {
+    "market": "Average",
+    "prices_july_2026": 15454.9,
+    "prices_august_2025": 7307.92,
+    "prices_august_2026": 11300.05,
+    "change_over_previous_year": null,
+    "change_over_previous_month": null
+  },
+  "message": "Data fetched successfully.",
+  "success": true
+}
