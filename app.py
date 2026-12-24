@@ -11,7 +11,7 @@ st.set_page_config(
 
 BASE_DIR = Path(__file__).resolve().parent
 
-st.title("Harvest IQ Analytics")
+st.title("🍎 HarvestIQ Analytics")
 st.subheader("Kotgarh Apple Sales Realisation Analytics")
 
 st.info(
