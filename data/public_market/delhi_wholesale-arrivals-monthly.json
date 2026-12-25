@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "key": "region_info",
+      "columns": [
+        {
+          "key": "market",
+          "title": "Market"
+        }
+      ]
+    },
+    {
+      "key": "arrivals",
+      "columns": [
+        {
+          "key": "arrivals_august_2026",
+          "title": "Arrivals August, 2026 (Metric Tonnes)"
+        },
+        {
+          "key": "arrivals_july_2026",
+          "title": "Arrivals July, 2026 (Metric Tonnes)"
+        },
+        {
+          "key": "arrivals_august_2025",
+          "title": "Arrivals August, 2025 (Metric Tonnes)"
+        }
+      ]
+    },
+    {
+      "key": "percentage_change",
+      "columns": [
+        {
+          "key": "change_over_previous_month",
+          "title": "Change (Over Previous Month)"
+        },
+        {
+          "key": "change_over_previous_year",
+          "title": "Change (Over Previous Year)"
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "market": "APMC Azadpur",
+      "arrivals_july_2026": 18301.8,
+      "arrivals_august_2025": 38153.8,
+      "arrivals_august_2026": 87516.6,
+      "change_over_previous_year": 129.38,
+      "change_over_previous_month": 378.19
+    },
+    {
+      "market": "APMC Keshopur",
+      "arrivals_july_2026": 56.99,
+      "arrivals_august_2025": null,
+      "arrivals_august_2026": 36.36,
+      "change_over_previous_year": null,
+      "change_over_previous_month": -36.2
+    }
+  ],
+  "title": "Market-wise Wholesale Arrivals Monthly Analysis (All Districts) for Apple in NCT of Delhi - August, 2026",
+  "total": {
+    "market": "Total",
+    "arrivals_july_2026": 18358.79,
+    "arrivals_august_2025": 38153.8,
+    "arrivals_august_2026": 87552.96,
+    "change_over_previous_year": null,
+    "change_over_previous_month": null
+  },
+  "message": "Data fetched successfully.",
+  "success": true
+}
