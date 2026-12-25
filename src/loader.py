@@ -1,8 +1,10 @@
-from pathlib import Path
 import csv
 import hashlib
 import json
 import re
+from pathlib import Path
+
+import pandas as pd
 
 RAW_DIR = Path("data/raw")
 STAGED_DIR = Path("data/staged")
@@ -175,6 +177,7 @@ def load_all_monthly_files():
         print("Row count check: PASSED")
 
     print("Header profiles:", json.dumps(schema_profiles, indent=2))
+    return pd.DataFrame(all_staged_rows)
 
 
 if __name__ == "__main__":
