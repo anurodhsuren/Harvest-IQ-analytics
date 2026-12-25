@@ -15,3 +15,9 @@ Thumbs.db
 *.log
 mlruns/
 data/staged/
+# Generated DuckDB database
+database/*.duckdb
+
+# Generated validation reports
+logs/validated_transactions.csv
+logs/set_aside_transactions.csv
