@@ -1,12 +1,23 @@
-import pandera as pa
+import pandera.pandas as pa
 from pandera.typing import Series
 
 
 class HarvestRecordSchema(pa.DataFrameModel):
-    record_id: Series[int] = pa.Field(gt=0, unique=True)
-    yield_kg: Series[float] = pa.Field(ge=0, nullable=False)
-    moisture_pct: Series[float] = pa.Field(ge=0, le=100, nullable=True)
+    TXN_NO: Series[str] = pa.Field(nullable=False)
+    TXN_DATE: Series[str] = pa.Field(nullable=False)
+    TYPE: Series[str] = pa.Field(nullable=False)
+
+    VARIETY: Series[str] = pa.Field(nullable=True)
+    GRADE: Series[str] = pa.Field(nullable=True)
+
+    QTY: Series[float] = pa.Field(ge=0, nullable=True)
+    UNIT: Series[str] = pa.Field(nullable=True)
+    RATE: Series[float] = pa.Field(ge=0, nullable=True)
+
+    MARKET: Series[str] = pa.Field(nullable=True)
+    FREIGHT: Series[float] = pa.Field(ge=0, nullable=True)
+    COMMISSION: Series[float] = pa.Field(ge=0, nullable=True)
 
     class Config:
         coerce = True
-        strict = True
+        strict = False
